@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        #container {
+            height: 200px;
+            width: 500px;
+            border: 2px solid red;
+        }
+        #box1{
+            height: 100px;
+            width: 100px;
+            background-color: burlywood;
+            float: right;
+            /* float possition right krney se parent element ke right mein chla jaayge that's it  , less used nowdays coz of flexbox */
+        }
+        #box2{
+            height: 100px;
+            width: 100px;
+            background-color: aquamarine;
+            float: left;
+        }
+        .box{
+            display: inline-block;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="box1" class="box">box1</div>
+        <div id="box2" class="box">box2</div>
+    </div>
+    
+</body>
+</html>

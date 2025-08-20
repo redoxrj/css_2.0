@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 6 pack progreammer */
+        /*  Pseudo-Classes (:) :A pseudo-class defines a special state of an element. */
+        /*  Pseudo-Elements (::) :A pseudo-element is used to style specific parts of an element. */
+        p::first-letter{
+            color: red;
+        }
+        p::first-line{
+            color: green;
+        }
+        /* ::first-line{
+            color: green;
+        } */
+         p::before{
+            content: "";
+            background-color: aqua;
+            display: block; 
+            /* default inline hoti h */
+            position: absolute;
+            top: 0%;
+            width: 100vw;
+            height: 100vh;
+            z-index: -1;
+            opacity: 0.1;
+
+            /* ::before is used mainly whern backgrrund image lgani ho */
+
+         }
+         *{
+            margin: 0;
+            padding: 0;
+         }
+         input::-webkit-file-upload-button{
+            background: black;
+            color: white;
+            border-radius: 20px;
+            padding: 1rem;
+            /* width: 100%; */
+
+         }
+         input{
+            color: red;
+            font-size: 1rem;
+
+         }
+         input::placeholder{
+            color: rgb(255, 192, 192);
+         }
+         /* :hover :active :first-child  :nth-child(2) these are psudeo classes */
+    </style>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, necessitatibus! Lorem, ipsum dolor sit amet consectetur adipisicing. Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, temporibus? Placeat fugit alias nemo accusamus ad minus temporibus expedita dolore.
+        <div>jdfjdfhdfdf</div>
+    </p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, necessitatibus!</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi, necessitatibus!</p>
+
+    <input type="file" name="" id="">
+    <input type="text" name="" id="" placeholder="your name please">
+</body>
+</html>

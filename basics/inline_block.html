@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+            }
+            .box{
+                width: 100px;
+                height: 100px;
+                background-color: brown;
+                display: inline-block;
+                margin: 5px;
+            }
+            #box2{
+                /* visibility: hidden; */
+                display: none; 
+                /* dom se hi hat jaaygea nama nishaan ni rhega size wgra bhi ni lega existing jo thi contraty to  visibility: hidden(na dikhega but size lega) */
+            }
+           
+            /* 
+            block elements -> kuch elements ki display by default block hoti hai like <p>,<h1>,<div>,<li>
+                poori horizontal space letye hai
+                height and width set kar sktey hai
+            inline elements -> kuch elements ki display by default inline hoti hai like <span>,<button>    
+                utni hia jgh letey ahi jitna conetnt ho uskey andar ,isliye horizontally chipak kar rehtry hai
+                height and width set nhi kar sktey hai(ineffective ho jaati hai)
+            inline-block elements -> rehega wo inline nature ka but property block elements ki properties use kar sktey hai like width and height set kar skety then    
+
+             */
+        </style>
+    </head>
+    <body>
+        <div id="box1" class="box">Box 1</div>
+        <div id="box2" class="box">Box 2 content</div>
+        <div id="box3" class="box">Box 3</div>
+
+    </body>
+    </html>
+</body>
+</html>

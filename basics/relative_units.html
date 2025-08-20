@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-size: 30px;
+        }
+        
+        #parent {
+            background-color: aqua;
+            height: 100px;
+            width: 200px;
+            font-size: 10px;
+            
+        }
+        #child {
+            background-color: red;
+            width: 50%; /* 100px hojayega cuurent case mein */
+            height: 30%; /* 33.33px hojayega cuurent case mein */
+            /* 
+            % yaani parent ke relatve hoga agar parent element nhi hai toh body/document ko parent/consider krega
+            apni w and h automatic pareent ke w x h k according set krega 
+            (dynamic krne ke liye)
+             */
+             /* font-size: 2em; */
+             /* em -> size according to parent's font size(dynamic krne ke liye) */
+             font-size: 2rem;
+             /* em -> size according to root element(*) font size(dynamic krne ke liye) */
+
+        }
+    </style>
+</head>
+<body>
+    <p>Raju</p>
+    <div id="parent">Parent
+               <div id="child">Child</div>
+    </div>
+    
+</body>
+</html>

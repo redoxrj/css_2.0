@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 6 pack progreammer */
+
+        .box{
+            height: 100px;
+            width: 100px;
+            background-color: rgb(245, 82, 82);
+            color: blue;
+            margin: 20px;
+            font-size: 2rem;
+            /* transition-property: all; */
+            /* transition-property: background-color;
+            transition-duration: 1.5s;
+            transition-timing-function: ease-in;
+            transition-delay: 1s; */
+            /* transition: background-color 1.5s ease-in 1s; */
+            /* transition: all 1.5s ease-in 1s; */
+            transition: all 0.5s ; 
+            /* by default linear */
+        }
+        .box:hover{
+            background-color: greenyellow;
+            color: blue;
+            /* width: 50vw; */
+            box-shadow: 0px 0px 20px black;
+            /* x and y cordinate pe 0 0 blur-itna and black colur ka */
+            /* transform: skewX(30deg) skewY(30deg); */
+            /* transform: translateX(50px) translateY(10px) ; */
+            /* transform: translate(50px,10px) ; */
+            /* transform: scale(1.5); */
+            /* transform: rotateY(360deg); */
+            /* transform: rotateZ(360deg); */
+            transform: rotateZ(360deg) scale(1.5) translate(50%,50%);
+            /* can give multiple transform properties at once */
+          
+        }
+        #box1{
+            /* animation-name: myAnimation;
+            animation-duration: 1s;
+            animation-delay: 1s;
+            animation-iteration-count: 5;
+            animation-timing-function: ease-in-out;
+            animation-fill-mode: forwards; */
+            /* animation: myAnimation 1s linear 0.5s infinite alternate; */
+        }
+        @keyframes myAnimation {
+            /* from{
+                background-color: red;
+
+            }
+            To{
+                background-color: greenyellow;
+
+            } */
+             0%{
+                background-color: red;
+             }
+             50%{
+                background-color: blue;
+                transform: scale(2);
+             }
+             100%{
+                background-color: greenyellow;
+                border-radius: 50%;
+             }
+            
+        }
+        
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div id="box1" class="box">1</div>
+        <div id="box2" class="box">2</div>
+        <div id="box3" class="box">3</div>
+        <div id="box4" class="box">4</div>
+    </div>
+    
+</body>
+</html>

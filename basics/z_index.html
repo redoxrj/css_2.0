@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .box{
+            height: 50px;
+            width: 50px;
+            /* margin: 5px; */
+            position: absolute;
+        }
+        #box1{
+            background-color: aqua;
+            top: 5px;
+            z-index: 1;
+            /* z-index applies to any position property excrpt static(coz that means mein toh normal document/page wise hi chalunga yaani chizey kahbhi bhi ek ke uper ek nhi aayengi
+            by default sbka z-index 0 hota hai - mien hoskti value
+            ) */
+        }
+        #box2{
+            background-color: red;
+            top: 30px;
+        }
+        #p_box{
+            height: 50px;
+            width: 50px;
+            position: absolute;
+            top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="p_box">
+    <div id="box1" class="box">Box 1</div>
+    <div id="box2" class="box">Box 2</div>
+</div>
+</body>
+</html>

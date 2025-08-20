@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        #box1{
+            background-color: blueviolet;
+            width: 50px;
+            height: 50px;
+            padding: 10px 15px 10px 10px;
+            margin: 5px 5px 5px 5px;
+            border: 2px solid green;
+            border-radius: 5px 25px 5px 5px;
+            box-sizing: border-box;
+            /* agar border-box hai toh box border ke around banega or conetnt automatice adjust ho jayega pading ya border deney se, conetnet-box hai toh box conetnt ke around bannega or cotnet ha h w same rhega box size bda hota jayega */
+        }
+        #box2{
+            background-color: red;
+            width: 50px;
+            height: 50px;
+            padding: 10px 15px 10px 10px;
+            margin: 10px 5px 5px 5px;
+        }
+        /* padding->space between content(html element content/within in groups) and its border
+        margin->space between two html elements
+        border-> border outline(oustide) of an  html element
+
+        padding and border ki wjah se original box ka width x height badh jaata hai extra spacing aaajati hai qunki until and unless box-sizing :border-box property set na ho jiseesy content ka size(w x h) keeping the box w x h same as defined(jo bola gya tha whi rhega always) automatically re adjust krdeta hia jo ki by default content-box rehti h
+
+        border-radius se kabhi box width x height nhi hilti/badhti
+        wanna make circle? keep w and h same of a div and make its border-radius 50%
+         */
+    </style>
+</head>
+<body>
+    <div id="box1">First</div>
+    <div id="box2">Second</div>
+    
+</body>
+</html>

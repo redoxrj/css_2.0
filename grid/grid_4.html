@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        h1{
+            text-align: center;
+        }
+        #container{
+            width: 81vw;
+            height: 500px;
+            border: 2px solid red;
+            display: grid;
+            /* grid-template-columns: 1fr 1fr 1fr; */
+            /* grid-template-columns: repeat(3,1fr) ; */
+            grid-template-columns: repeat(3, minmax(100px,1fr)) ;
+            /* mininum tih 100px rhei hi rhein kisi bhi screen par grid cell ki max 1 fr tak */
+
+            /* equal fraction mein baat do avaialble space ko 3 bhaag m */
+            /* grid-template-columns: 1fr 2fr 1fr; */
+            /* gap: 34px; */
+            row-gap: 20px;
+            column-gap: 30px;
+            /* try to use gap in flexbox and grid instead of padding */
+            align-items: center;
+            justify-items: center;
+            /* above property used within grid  */
+
+            /* justify and align content =>place-content will be applicable when container is large and grid inside it is small */
+
+           
+            
+        }
+        
+        .box{
+            /* margin: 5px;  */
+         height:75px;
+            width: 75px;
+        }
+        #box1{
+            background-color: red;
+           
+
+        }
+        #box2{
+            background-color: green;
+            
+
+        }
+        #box3{
+            background-color: blue;
+           
+           
+        }
+        #box4{
+            background-color: rgb(26, 70, 112);
+          
+        }
+        #box5{
+            background-color: aqua;
+            align-self: start;
+            justify-self: start;
+
+            
+        }
+       
+    </style>
+</head>
+<body>
+    <h1>Grid Container</h1>
+    <div id="container">
+        <div id="box1" class="box">nav</div>
+        <div id="box2" class="box">section</div>
+        <div id="box3" class="box">section</div>
+        <div id="box4" class="box">aside</div>
+        <div id="box5" class="box">footer</div>
+        <div id="boxd" class="box" style="background-color: brown;">box</div>
+       
+        
+    </div>
+</body>
+</html>

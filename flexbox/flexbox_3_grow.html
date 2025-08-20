@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        h1{
+            text-align: center;
+        }
+        #container{
+            width: 600px;
+            height: 500px;
+            border: 2px solid red;
+            display: flex;
+            /* even though each box ka original w x h 75px defined tha aagr more boxes aaynegey toh boxes ka size auto-refined/calulcte/minimized ho jaayge , flex ke w x h se jyada /paar ni hoskta ;items sikud/shrink ho jaayngey space mein kami aayi toh until and unles flex-wrap is set to nowrap(default) */
+            flex-direction: row;
+            justify-content: center;
+            /* justify-content property is used when whern flex conatiner is large and its flex items are small and there is always a space is remianing */
+            /* flex-wrap: wrap; */
+            /* flex-wrap : wrap krney se ab agr space mein kami bhi aayi toh next conatiner ko wrap kr dega yaai=ni niechey shift krdega ek ek krke keeeing the w x h same of boxes as defined */
+            align-items: flex-start;
+            /*justify-content hmesha main-axis ke liye hoti h or  align-items cross-axis ke liye , w.r.t to flex-direction: row and column... */
+            align-content: flex-start;
+            /* align-content is used to adjust space between flex lines within a container when there is extra space between flex items along cross-axis (similar to justify-content jaisi values hongi)  */
+        }
+        #box1{
+            background-color: red;
+        }
+        #box2{
+            background-color: green;
+        }
+        #box3{
+            background-color: blue;
+            /* align-self: center; */
+            /* when we do align-items ,align-self is applied to all items of the flex conatiner
+            align-self allows individual items to ovveride the container's align-items property
+             */
+             flex-grow: 1; /* by default values 0 */
+             /* iss case mein agar f-conatiner grow hua toh sbka size unkey max size tak hi jaa paayega baaki bcha hua size box 3 khaa jaaygea/le lega */
+             flex-grow: 2;
+             /* when .box has f-grow : 1 and #box3 has f-grow:2 then jab f-container grow krga definef height tak toh sabki shame rhegi width but after that baaki teeno box ko grow par equal wiydth milega but box3 ko unsey jyada */
+             
+             /* flex-items agar space kam ho toh by default shrink honey lagtey hai but by default wo grow ni hotey agar flex connatiner ka size badhney lgey(wo by default apney defined size tak max jaa paatye hai baaki jagh chhodney lgety h) */
+             
+
+        }
+        #box4{
+            background-color: orchid;
+        }
+        .box{
+            border: 2px solid black;
+            margin: 5px;
+            height: 75px;
+            width: 100px;
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flex Container</h1>
+    <div id="container">
+        <div id="box1" class="box">box1</div>
+        <div id="box2" class="box">box2</div>
+        <div id="box3" class="box">box3</div>
+        <div id="box4" class="box">box4</div>
+        <!-- <div id="box4" class="box">box4</div>
+        <div id="box4" class="box">box4</div>
+        <div id="box4" class="box">box4</div>
+        <div id="box4" class="box">box4</div> -->
+
+        
+    </div>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .box{
+            background-color: green;
+            height: 50px;
+            width: 50px;
+            margin: 5px;
+        }
+        #box1{
+            position: static;
+        }
+        #box2{
+            position: relative;
+            top: 10px;
+            left: 50px;
+        }
+        #box3{
+            position: absolute;
+            top: 20px;
+        }
+        #box4{
+            position: fixed;
+            top: 20px;
+            right: 30px;
+        }
+        #box5{
+            position: sticky;
+            top: 0px;
+            /* sticky and fixed are similar(view port h and w se relative hota) the only diffrence is that ,
+            stikcy postion is based on koi particular condition ke true honey par hi , is case mein jaisje hi #box5 top se 0px par hoga wo fixed hojaaygea 
+             */
+        }
+
+        /* 
+        static -> by default static hi rehta hai
+        relative -> apney original postion(jo tha) ke accoring hoga (left,right,top,bottom) 
+        absolute ->page ke coney se hoga (nearest parent ancestor ki position se relative hoga) se (left,right,top,bottom)  ,ek level uper chahda hua hota hai page ke but movable on scroll
+        fixed ->page ke coney se hoga (screen/window view port height and width  se relative hoga even if it's placed like a child of it's parent)  ,ek level uper chahda hua hota hai page ke but not movable on scroll even(ekdum fixed like navbar)
+         */
+    </style>
+</head>
+<body>
+    <div id="box1" class="box">static</div>
+    <div id="box2" class="box">relative</div>
+    <div id="box3" class="box">abosultue</div>
+    <div id="box4" class="box">fixed</div>
+    <div id="box5" class="box" >sticky</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    
+</body>
+</html>

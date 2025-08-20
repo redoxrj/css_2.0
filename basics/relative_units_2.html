@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            font-size: 25px;
+        }
+        /* body{
+            font-size: 50px;
+        } */
+        #first{
+            background-color: aqua;
+            width: 500px;
+            height: 200px;
+            font-size: 50px;
+        }
+        /* always remmeber if nothing is sepcified explicitity for that thing/div either wxh or font size jo uska exiting parent hoga usi se vo value inherit kr lega */
+        #second{
+            background-color: brown ;
+            width: 50%;
+            height: 60%;
+            /* % yaani parent ka % kitna lein/hoga w x h conetext mein */
+            /* font-size: 0.5em; */
+            /* em yaani parent element ka kitna guna/times hoga font size ke context mien */
+            font-size: 0.5rem;
+            /* rem yaani immediate parent element ka bjaye root element(*) se font size compare kro that's it */
+
+
+        }
+    </style>
+</head>
+<body>
+    BOdy
+    <div id="first">First
+        <div id="second">Second</div>
+    </div>
+    
+    BOdy
+
+</body>
+</html>

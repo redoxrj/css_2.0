@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        h1{
+            text-align: center;
+        }
+        #container{
+            height: 90vh;
+            width: 60% ;
+            background-color: burlywood;
+            border: 2px solid red;
+            margin: 0px auto;
+            display: flex;
+            flex-direction: row;
+        flex-wrap: wrap;
+        /* spcae kam hoga toh conatiner automayic flex-items sa w or h uske accodirnf reduce/shrink krdega ,taht's why we use flex-wrap taaki whi w x h  ho jo specified hai f-items ka */
+        /* gap: 10px; */
+        justify-content: center;
+        align-items: flex-start;
+        /* align-items is basically align-self property to each/all items */
+        /* align-content: space-evenly; */
+        /* align-content property is used to control the spacing between rows (in a multi-line flex container, i.e., when flex-wrap: wrap is enabled). */
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            margin: 10px;
+            background-color: tomato;
+
+        }
+        #box3{
+            align-self: center;
+        }
+        #box2{
+            order: -1;
+            /* order sbka define krna pdega tabhi optimally hoga */
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <h1 id="naming">Container</h1>
+    <div id="container">
+        <div class="box" id="box1">box1</div>
+        <div class="box" id="box2">box2</div>
+        <div class="box" id="box3">box3</div>
+        <div class="box" id="box4">box4</div>
+        <div class="box" id="box5">box5</div>
+        <div class="box" id="box6">box6</div>
+        <div class="box" id="box7">box7</div>
+        <div class="box" >box7</div>
+        <div class="box" >box7</div>
+        <div class="box" >box7</div>
+        <div class="box" >box7</div>
+        <div class="box" >box7</div>
+        <div class="box" >box7</div>
+        <div class="box" >box7</div>
+    </div>
+</body>
+</html>

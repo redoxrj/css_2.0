@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="./style.css"> -->
+    <style>
+        
+        /* h1{
+            color: red ;
+            background-color: yellow;
+        } */
+         /* elemeent(html) selector  */
+        p{
+            color: blue;
+            background-color: gray;
+        }
+        *{
+            color: aqua;
+            margin: 0;
+            padding: 0;
+        }
+        /* id and class selector */
+        #as{
+            color: hotpink;
+
+        }
+        /* group selector (using commma ,) */
+        h3,p,#as{ 
+            color: yellow;
+
+        }
+        /* descdant selector (kabhi bhi ho ander) */
+        /* div p{
+            color: red;
+        } */
+        /* descdant selector with direct child(first child shoulbe be this) */
+        div > p{
+            color: green;
+        }
+        .box{
+            background-color: aquamarine;
+            height: 500px;
+            width: 500px;
+            background-image: url(./myntra.png);
+            border: 2px solid blue;
+            /* background-size: contain; */
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        #box2{
+            height: 100px;
+            width: 600px;
+            border: 2px solid red;
+            background-color: aliceblue;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="as" >I AM THE KING</h1>
+    <p >Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni minus sequi blanditiis dignissimos.</p>
+    <h3>YOYOY YOY</h3>
+
+    <div>
+        <p>Lorem ipsum dolor sit. <div>dd <p>lorem 4545 <p>lorm2</p></p>  </div> </p>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Distinctio, repellendus dignissimos.</p>
+    </div>
+    <p style="visibility: hidden;" >skjdjfskjdfskdf</p>
+
+    <div><a href=""> <p>asasasasas</p> </a> </div>
+
+    <div class="box">
+
+    </div>
+
+    <div id="box2">
+        Lorem ipsum dolor sit 
+    </div>
+</body>
+</html>

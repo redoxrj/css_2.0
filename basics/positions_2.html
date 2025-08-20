@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            margin: 20px;
+        }
+        #box1{
+            background-color: tomato;
+            position: static; 
+            /* by defualt yhi rehhta hai koi fark ni pehnda page ki oroginal layer(z-index = 0 hota h) mein  z index use ni kar sktye */
+
+        }
+        #box2{
+            background-color: blue;
+            position: relative;
+            left: 50px;
+            top: 30px;
+            /* apney orignial postion mein jo paint honey wala tha/hua tha uske relative mein hoga postion deifrence,same layer layer mein rehta hai page k */
+            z-index: 1;
+        }
+        #box3{
+            background-color: aqua;
+            position: absolute;
+            /* ye postion select krtey hi apna orifnal page ki layer chhod dega or ek layer uper aajeyga page, and ye rraltive to its closeset anacestor hoga , dom/port hoga in case of no //page ke koney se raltive hoga  */
+            left: 50px;
+            top: 85px;
+            /* z-index: -1; */
+
+        }
+        #box4{
+            background-color: blueviolet;
+            position: fixed;
+            /* ye bhi page se bahar , 1 layer uper aajeyga but fixed reherga view port se //page ke koney se raltive hoga */
+            top: 90px;
+            left: 50px;
+
+        }
+        #box5{
+            background-color: chartreuse;
+            position: sticky;
+            top: 0px;
+            /* sticky postion also behaves same like fixed but they become fixed only when a  particlulr conditoion true ho jaaye */
+        }
+    </style>
+</head>
+<body>
+    <div class="box" id="box1">box1</div>
+    <div class="box" id="box2">box2</div>
+    <div class="box" id="box3">box3</div>
+   
+    <div class="box" id="box4">box4</div>
+    <div class="box" id="box5">box5</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+    <div class="box" >box</div>
+</body>
+</html>
